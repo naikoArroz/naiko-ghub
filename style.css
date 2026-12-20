@@ -1,0 +1,13 @@
+body {
+
+    background-color: #212121;
+
+}
+
+.main {
+
+    background-color: #808080;
+    margin-left: 5vh;
+    margin-right: 5vh;
+    min-height: 100vh;
+}
