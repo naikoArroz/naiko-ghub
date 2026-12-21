@@ -11,7 +11,7 @@ body {
     display: flex;
     background-color: #808080;
     margin: 0 5vh;
-    min-height: 100vh;
+    min-height: 60vh;
     padding-top: 25px;
     padding-left: 40px;
     padding-right: 40px;
@@ -43,7 +43,14 @@ body {
 .main-naiko-title img:hover {
 
     transform: scale(1.08);
-    box-shadow: 0 10px 25px rgba(0,0,0, 0.35);
+    box-shadow: 0 10px 25px rgba(0,0,0, 0.15);
+
+}
+
+.main-naiko-title img:active {
+
+    transform: scale(0.92);
+
 
 }
 
@@ -69,8 +76,8 @@ body {
     width:0;
 
     animation: 
-    write 1.25s steps(12, end) forwards,
-    cursor 0.75s step-end infinite;
+    write 1.25s steps(12, end) 2.2s forwards,
+    cursor 1.25s step-end infinite;
     
 }
 
@@ -78,7 +85,9 @@ body {
 
     margin: 8px 0 0 0;
     font-family: "JetBrains Mono", sans-serif;
-    font-size: 16px;
+    font-size: 20px;
+    max-width: 95%;
+    animation: textcrtspawn 0.45s steps(6, end) 2.6s backwards
 
 }
 
@@ -129,6 +138,44 @@ body {
 @keyframes write {
     from {width: 0;}
     to { width: 12ch;}
+}
+
+@keyframes textcrtspawn {
+
+    0% {
+
+        opacity: 0;
+        transform: translateX(8px) scaleY(0.1);
+        filter: brightness(3) drop-shadow(0 0 8px #00FF66)
+
+    }
+    40% {
+
+        opacity: 1;
+        transform: translateY(-2px) scaleY(1.05);
+        filter: brightness(1) drop-shadow(0 0 12px #00FF66);
+
+    }
+    65% {
+
+        opacity: 0.4;
+        transform: translateX(-2px);
+
+    }
+    80% {
+
+        opacity: 1;
+        transform: translatex(2px);
+
+    }
+    100% {
+
+        opacity: 1;
+        transform: translate(0) scaleY(1);
+        filter: brightness(1) drop-shadow(0 0 0 transparent)
+
+    }
+
 }
 
 @keyframes cursor {

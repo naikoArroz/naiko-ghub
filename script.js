@@ -1,10 +1,10 @@
 const lines = [
 
-    "[ <span class= 'boot-ok'>OK</span> ] initializing system.naiko-gamehub... ",
-    "[ <span class= 'boot-ok'>OK</span> ] loading memory modules (67TB)... ",
-    "[ <span class= 'boot-ok'>OK</span> ] feeding bob... ",
-    "[ <span class= 'boot-ok'>OK</span> ] fetching user_profile: naiko... ",
-    "> starting interface..."
+    "C:users/naiko: [ <span class= 'boot-ok'>OK</span> ] initializing system.naiko-gamehub... ",
+    "C:users/naiko: [ <span class= 'boot-ok'>OK</span> ] loading memory modules (67TB)... ",
+    "C:users/naiko: [ <span class= 'boot-ok'>OK</span> ] feeding bob... ",
+    "C:users/naiko: [ <span class= 'boot-ok'>OK</span> ] fetching user_profile: naiko... ",
+    "C:users/naiko: > starting interface..."
     
 ];
 
