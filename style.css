@@ -15,7 +15,7 @@ body {
     padding-top: 25px;
     padding-left: 40px;
     padding-right: 40px;
-    padding-bottom: 10px;
+    padding-bottom: 20px;
     border-radius: 50px;
     flex-direction: column;
 
@@ -37,6 +37,10 @@ body {
     height: 450px;
     width: 450px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    -webkit-user-drag: none;
+    user-select: none;
+    -ms-user-select: none;
+    -webkit-user-select: none;
 
 }
 
@@ -91,6 +95,12 @@ body {
 
 }
 
+.main-naiko-title-text p:nth-of-type(1) { animation-delay: 2.6s;}
+.main-naiko-title-text p:nth-of-type(2) { animation-delay: 3s;}
+.main-naiko-title-text p:nth-of-type(3) { animation-delay: 3.4s;}
+.main-naiko-title-text p:nth-of-type(4) { animation-delay: 3.8s;}
+.main-naiko-title-text p:nth-of-type(5) { animation-delay: 4.2s;}
+
 #loader {
 
     position: fixed;
@@ -130,7 +140,8 @@ body {
 
 .boot-ok {
 
-    color: #4ade80;
+    filter: drop-shadow(0 0 8px #b2b2b2);
+    color: #d6d6d6;
     font-weight: 700;
 
 }
@@ -146,14 +157,14 @@ body {
 
         opacity: 0;
         transform: translateX(8px) scaleY(0.1);
-        filter: brightness(3) drop-shadow(0 0 8px #00FF66)
+        filter: brightness(3) drop-shadow(0 0 8px #cacaca)
 
     }
     40% {
 
         opacity: 1;
         transform: translateY(-2px) scaleY(1.05);
-        filter: brightness(1) drop-shadow(0 0 12px #00FF66);
+        filter: brightness(1) drop-shadow(0 0 12px #ffffff);
 
     }
     65% {
